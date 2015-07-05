@@ -1,4 +1,4 @@
-Welcome to the Silent-Comics-Wordpress-Theme wiki!
+Welcome to the Silent-Comics-WordPress-Theme wiki!
 
 ## A few words of warning
 
