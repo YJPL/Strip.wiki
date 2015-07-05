@@ -44,7 +44,7 @@ Clicking on one image will then take the user to one single image—so the story
 ![Single panel / image view](http://silentcomics.com/images/panel-image-view.jpg)
 Single panel/image view
 
-Or, if you have multiple images per comic post, you can also use an image. I have tested and would recommend RoyalSlider or Portfolio Slideshow Pro (see above).
+Or, if you have multiple images per comic post, you can also use an image. I have tested and would recommend RoyalSlider or Portfolio Slideshow Pro (see below).
 
 ![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view.jpg)
 RoyalSlider panel view
