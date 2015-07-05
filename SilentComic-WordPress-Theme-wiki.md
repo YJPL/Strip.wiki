@@ -50,22 +50,17 @@ Clicking on one image will then take the user to one single image—so the story
 
 Or, if you have multiple images per comic post, you can also use an image. I have tested and would recommend RoyalSlider or Portfolio Slideshow Pro (see above).
 
-<figure>
-	<img src="http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view.jpg"></a>
-	<figcaption>RoyalSlider panel view</figcaption>
-</figure>
+![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view.jpg)
+RoyalSlider panel view
 
-<figure>
-	<img src="http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view-02.jpg"></a>
-	<figcaption>RoyalSlider panel view — transition</figcaption>
-</figure>
+![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view-02.jpg)
+RoyalSlider panel view — transition
 
 8. You can use the widget to display three columns above the footer. 
 
-<figure>
-	<img src="http://silentcomics.com/images/customise-dashboard.jpg"></a>
-	<figcaption>Customise</figcaption>
-</figure>
+![customise dashboard](http://silentcomics.com/images/customise-dashboard.jpg)
+Customise
+
 
 ¹ Replace this part: 
 
