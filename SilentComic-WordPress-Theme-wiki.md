@@ -1,12 +1,10 @@
 Welcome to the Silent-Comics-WordPress-Theme wiki!
 
 ## A few words of warning
+The theme is not optimized for production yet, but feel free to grab a copy an test it. If you are a WordPress developer, and can do a theme review, that would be awesome.
 
-***
 ## Theme Aim and Focus 
-The main focus of the theme is to be a clutter-free receptacle for comics. It can display large images, galleries or slideshow and resize for mobile and tablets.
-The comic post format has a simple navigation that focus on comics. You can upload a comic page by page or display panels as a WP gallery on a post. In this logic the theme can read an episode panel by panel or page by page. Multi-stories enabled by custom taxonomies (nothing too fancy).
-On the side, there is a blog, with simple typography, supporting post-formats (e.g. video, audio). Three columns footer widget, no sidebars. 
+The aim of the theme is to be a clutter-free receptacle for comics. It can display large images, galleries or slideshow that will resize on mobile and tablets. Its main function is a comic post format with simple navigation for comics. You can upload a comic page by page or display panels as a WP gallery on a post. In this logic the theme can read a story episode panel by panel or page by page. The theme enables series thanks to the custom taxonomy “story”. If no category is set for a comic story, the comic post will default to “draft”. One column blog with simple typography, supporting post-formats (e.g. video, audio). Three columns footer widget, no sidebars. 
 
 ## Features:
 *white, light, one-column, fixed-layout, responsive-layout, custom-background, custom-colors, custom-header, custom-menu, featured-images, flexible-header, post-formats, editor-style*
