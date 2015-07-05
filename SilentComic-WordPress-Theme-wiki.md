@@ -34,19 +34,15 @@ The theme is not optimised for production yet, but feel free to grab a copy an t
 5. To publish a comic you just need to post as “comic” or add a new comic. To sort comics by story titles, if you want multiple stories, just add a story name. Each series will live in a loop of its own. There is a custom taxonomy-story-draft.php. This is the default unclassified comic stories. Uncategorized stories will automatically be sorted as “draft”.
 The comic stories taxonomies are called by archive-comic.php. You will have to create your own taxonomy-$taxonomy-$term.php manually for each story, after taxonomy-story-draft.php.e.g. if you create a story called “New”, you’ll need to add a file taxonomy-story-new.php. A story title will show in the left hand side above the comic posts, so it’s best to keep titles reasonably short.
 
-7. Now you decide. You can post each comic episode as a single image. Or, if you post several images in one comic. They will display nicely, taking advantage of the built-in WordPress gallery function. 
+6. Now you decide. You can post each comic episode as a single image. Or, if you post several images in one comic. They will display nicely, taking advantage of the built-in WordPress gallery function. 
 
-<figure>
-	<img src="http://silentcomics.com/images/3-columns-gallery.jpg"></a>
-	<figcaption>e.g. a three columns comic post</figcaption>
-</figure>
+![A three columns comic post](http://silentcomics.com/images/3-columns-gallery.jpg)
+e.g. a three columns comic post
 
 Clicking on one image will then take the user to one single image—so the story can read panel by panel. This allows navigation by click and by keyboard.
 
-<figure>
-	<img src="http://silentcomics.com/images/panel-image-view.jpg"></a>
-	<figcaption>Single panel/image view</figcaption>
-</figure>
+![Single panel / image view](http://silentcomics.com/images/panel-image-view.jpg)
+Single panel/image view
 
 Or, if you have multiple images per comic post, you can also use an image. I have tested and would recommend RoyalSlider or Portfolio Slideshow Pro (see above).
 
@@ -56,7 +52,7 @@ RoyalSlider panel view
 ![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view-02.jpg)
 RoyalSlider panel view — transition
 
-8. You can use the widget to display three columns above the footer. 
+You can use the widget to display three columns above the footer. 
 
 ![customise dashboard](http://silentcomics.com/images/customise-dashboard.jpg)
 Customise
