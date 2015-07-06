@@ -9,7 +9,7 @@ The aim of the theme is to be a clutter-free receptacle for comics. It can displ
 ## Features:
 *white, light, one-column, fixed-layout, responsive-layout, custom-background, custom-colors, custom-header, custom-menu, featured-images, flexible-header, post-formats, editor-style*
 Minimal look, custom posts format for comics, no sidebar, large images. Custom login page. Large body text set in [Fenix](http://tipotype.com/fenix/), all headings set in Futura.
-The theme is light-weight and works fine with the latest WordPress version (4.3.0). 
+Light-weight theme, tested with the latest WordPress version (4.3.0). 
 
 ![Custom Login Page](http://silentcomics.com/images/Custom-Login.png)
 
