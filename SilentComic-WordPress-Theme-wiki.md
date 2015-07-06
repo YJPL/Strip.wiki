@@ -37,25 +37,25 @@ The comic stories taxonomies are called by archive-comic.php. You will have to c
 6. Now you decide. You can post each comic episode as a single image. Or, if you post several images in one comic. They will display nicely, taking advantage of the built-in WordPress gallery function. 
 
 ![A three columns comic post](http://silentcomics.com/images/3-columns-gallery.jpg)
-e.g. a three columns comic post
+_e.g. a three columns comic post_
 
 Clicking on one image will then take the user to one single image—so the story can read panel by panel. This allows navigation by click and by keyboard.
 
 ![Single panel / image view](http://silentcomics.com/images/panel-image-view.jpg)
-Single panel/image view
+_Single panel/image view_
 
 Or, if you have multiple images per comic post, you can also use an image. I have tested and would recommend RoyalSlider or Portfolio Slideshow Pro (see below).
 
 ![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view.jpg)
-RoyalSlider panel view
+_RoyalSlider panel view_
 
 ![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view-02.jpg)
-RoyalSlider panel view — transition
+_RoyalSlider panel view — transition_
 
 You can use the widget to display three columns above the footer. 
 
 ![customise dashboard](http://silentcomics.com/images/customise-dashboard.jpg)
-Customise
+_Customise_
 
 ¹ Replace this part: 
 
