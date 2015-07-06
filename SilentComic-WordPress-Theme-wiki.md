@@ -37,7 +37,7 @@ The comic stories taxonomies are called by archive-comic.php. You will have to c
 6. Now you decide. You can post each comic episode as a single image. Or, if you post several images in one comic. They will display nicely, taking advantage of the built-in WordPress gallery function. 
 
 ![A three columns comic post](http://silentcomics.com/images/3-columns-gallery.jpg)
-_e.g. a three columns comic post_
+_Example, a three columns comic post_
 
 Clicking on one image will then take the user to one single image—so the story can read panel by panel. This allows navigation by click and by keyboard.
 
