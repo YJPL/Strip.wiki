@@ -71,45 +71,54 @@ _Customise_
 * If after changing theme or re-activating the theme, your comics posts won’t show, go to Setting > Permalinks > Save, which will refresh the installation. This shouldn’t happen, though, since this issue is fixed by [Flushing Rewrite on Activation](https://codex.wordpress.org/Function_Reference/register_post_type#Flushing_Rewrite_on_Activation) ✓) 
 
 
+## Known issues
+
+- [ ] As far as comics editing and management capabilities go, the functions are very basic. In part by design: why complicate things by adding useless features? But also due to my limited coding experience. 
+- [ ] Comics navigation: the `<title>` link will show up in the middle of the page beneath the comic. An episode’s title (comic post) should not be too long so the navigation doesn’t break on mobile.
+- [ ] If a comic post is uncategorised it will return an error when `WP_DEBUG` is *true*. The comics are sorted by custom taxonomy “story”; so before adding your own story titles, you should add a “draft” category in the “story” box. From there on if you forget to assign a category to your comic post, comics that are not categorized will then fall as “story draft” without prompting any error.
+- [ ] The theme does not (yet) serve smaller images files for mobile as I have not figured the best way to do that.
+- [ ] On the blog side, post formats styling is not 100% completed— Styles for headings, typography rules etc. needs more work. 
+- [ ] If after changing theme or re-activating the theme, your comics posts won’t show, go to Setting > Permalinks > Save, which will refresh the installation. This shouldn’t happen, though, since this issue is fixed by [Flushing Rewrite on Activation](https://codex.wordpress.org/Function_Reference/register_post_type#Flushing_Rewrite_on_Activation) ✓) 
+
 ## To do:
 ✓ = *done* ✓⚡︎ = *partially done*. **Blank** indicates *room for improvement / work to be done*.
 {: .notice}
-*	Modify navigation to show first, previous, next, last webcomic post ✓
-*	Improve custom post and theme logic from a user point of view ✓⚡︎
-*	Fix said navigation icons — as svg symbols with png fallback
-* Design a minimal, custom post type for comics ✓
-* Re-design the category archive page(s) with custom categories
-* Reverse WP default order for comics archive ✓
-*	Page grid to display books / episodes if not in archive
-*	Add columns for extra large images ✓
-*	Fix 3 columns footer widget media queries ✓
-* Markup clean-up: trim unused code
-* add / enable multiple stories by category ✓
-* Style single images navigations (e.g. for separate panels) ✓⚡︎
-* Redesign header.php
-* Re-write image.php -> Fix image per image comic posts navigation, navigate through images within the same post.
-* Improve customisation (e.g. custom logo over header image, etc.)
-* Fix or remove sidebar (there should be no sidebar) ✓
-* improve category.php & custom comic categories—new logic uses custom taxonomies, rather than built-in categories ✓
-* Improve mobile viewing ✓⚡︎
-*	Fix comments JS, PHP & CSS ✓⚡︎
-* style sticky post, pagelink and various post formats classes
-*	Lots of small css tweaks and fixes
-*	Design a consistent colour scheme!!!
-*	Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
-*	Third parties integration (e-commerce, social media, etc.) ⚡︎
-*	Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
-*	Functions.php has a “print” tag — the function to allow users to pick panels and order prints needs to be implemented.
-*	Improve 404 page ✓
-*	Fix compatibility issues for Internet Explorer & other browsers
-*	Custom webfonts not loading on iPad 
-*	Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
-*	Split the comic functions from the theme in a separate plugin (in compliance with WP best practices)
-*	Test + feedback + implementation ⚡︎
-*	Review the navigation / pagination logic (test) ✓
-*	Add search for custom taxonomies ⚡︎
-*	Write documentation ⚡︎
-*	…
+- [x]	Modify navigation to show first, previous, next, last webcomic post ✓
+- [ ]	Improve custom post and theme logic from a user point of view ✓⚡︎
+- [x]	Review the navigation / pagination logic (test) ✓
+- [x] Design a minimal, custom post type for comics ✓
+- [x] Add and enable multiple stories by custom taxonomies ✓
+- [x] improve category.php & custom comic categories—new logic uses custom taxonomies, rather than built-in categories ✓
+- [x] Re-design the archive page(s) with custom taxonomies ✓
+- [x] Reverse WP default order for comics archive ✓
+- [x]	Page grid to display books / episodes if not in archive
+- [x]	Add columns for extra large images ✓
+- [x]	Fix 3 columns footer widget media queries ✓
+- [x] Fix or remove sidebar (there should be no sidebar) ✓
+- [ ] Style single images navigations (e.g. for separate panels) ✓⚡︎
+- [ ] Improve mobile viewing ✓⚡︎
+- [ ]	Fix comments JS, PHP & CSS ✓⚡︎
+- [ ]	Improve 404 page ✓⚡︎
+- [ ] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. ✓⚡︎
+- [ ]	Add search for custom taxonomies ⚡︎
+- [ ]	Write documentation ⚡︎
+- [ ]	Third parties integration (e-commerce, social media, etc.) ⚡︎
+- [ ]	Test + feedback + implementation ⚡︎
+- [ ]	Add comics navigation icons; add svg symbols with png fallback
+- [ ]	Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
+- [ ]	Custom webfonts not loading on iPad 
+- [ ] Redesign header.php
+- [ ] Improve customisation (e.g. custom logo over header image, etc.)
+- [ ] style sticky post, pagelink and various post formats classes
+- [ ]	Lots of small css tweaks and fixes
+- [ ]	Design a consistent colour scheme!!!
+- [ ]	Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
+- [ ]	Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
+- [ ]	Functions.php has a “print” tag — the function to allow users to pick panels and order prints needs to be implemented from there
+- [ ]	Fix compatibility issues for Internet Explorer & other browsers
+- [ ]	Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
+- [ ] Markup clean-up: trim unused code
+- [ ]	…
 
 ## Code review needed
 
