@@ -97,7 +97,7 @@ _Customise_
 - [ ]	Add comics navigation icons; add svg symbols with png fallback
 - [ ]	Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
 - [ ]	Custom webfonts not loading on iPad 
-- [ ] Redesign header.php
+- [ ]   Redesign header.php
 - [ ] Improve customisation (e.g. custom logo over header image, etc.)
 - [ ] style sticky post, pagelink and various post formats classes
 - [ ]	Lots of small css tweaks and fixes
