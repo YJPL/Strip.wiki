@@ -73,40 +73,39 @@ _Customise_
 ## To do:
 ✓ = *done* ✓⚡︎ = *partially done*. **Blank** indicates *room for improvement / work to be done*.
 {: .notice}
-- [x]	Modify navigation to show first, previous, next, last webcomic post ✓
-- [ ]	Improve custom post and theme logic from a user point of view ✓⚡︎
-- [x]	Review the navigation / pagination logic (test) ✓
+- [x] Modify navigation to show first, previous, next, last webcomic post ✓
+- [ ] Improve custom post and theme logic from a user point of view ✓⚡︎
+- [x] Review the navigation / pagination logic (test) ✓
 - [x] Design a minimal, custom post type for comics ✓
 - [x] Add and enable multiple stories by custom taxonomies ✓
 - [x] improve category.php & custom comic categories—new logic uses custom taxonomies, rather than built-in categories ✓
 - [x] Re-design the archive page(s) with custom taxonomies ✓
 - [x] Reverse WP default order for comics archive ✓
-- [x]	Page grid to display books / episodes if not in archive
-- [x]	Add columns for extra large images ✓
-- [x]	Fix 3 columns footer widget media queries ✓
+- [x] Page grid to display books / episodes if not in archive
+- [x] Add columns for extra large images ✓
+- [x] Fix 3 columns footer widget media queries ✓
 - [x] Fix or remove sidebar (there should be no sidebar) ✓
 - [ ] Style single images navigations (e.g. for separate panels) ✓⚡︎
 - [ ] Improve mobile viewing ✓⚡︎
-- [ ]	Fix comments JS, PHP & CSS ✓⚡︎
-- [ ]	Improve 404 page ✓⚡︎
+- [ ] Fix comments JS, PHP & CSS ✓⚡︎
+- [ ] Improve 404 page ✓⚡︎
 - [ ] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. ✓⚡︎
-- [ ]	Add search for custom taxonomies ⚡︎
-- [ ]	Write documentation ⚡︎
-- [ ]	Third parties integration (e-commerce, social media, etc.) ⚡︎
-- [ ]	Test + feedback + implementation ⚡︎
-- [ ]	Add comics navigation icons; add svg symbols with png fallback
-- [ ]	Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
-- [ ]	Custom webfonts not loading on iPad 
-- [ ]   Redesign header.php
-- [ ] Improve customisation (e.g. custom logo over header image, etc.)
+- [ ] Add search for custom taxonomies ⚡︎
+- [ ] Write documentation ⚡︎
+- [ ] Third parties integration (e-commerce, social media, etc.) ⚡︎
+- [ ] Test + feedback + implementation ⚡︎
+- [ ] Add comics navigation icons; add svg symbols with png fallback
+- [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
+- [ ] Custom webfonts not loading on iPad 
+- [ ] Redesign header.php to improve customisation e.g. enable custom logo over header image, etc.)
 - [ ] style sticky post, pagelink and various post formats classes
-- [ ]	Lots of small css tweaks and fixes
-- [ ]	Design a consistent colour scheme!!!
-- [ ]	Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
-- [ ]	Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
-- [ ]	Functions.php has a “print” tag — the function to allow users to pick panels and order prints needs to be implemented from there
-- [ ]	Fix compatibility issues for Internet Explorer & other browsers
-- [ ]	Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
+- [ ] Lots of small css tweaks and fixes
+- [ ] Design a consistent colour scheme!!!
+- [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
+- [ ] Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
+- [ ] Functions.php has a “print” tag — the function to allow users to pick panels and order prints needs to be implemented from there
+- [ ] Fix compatibility issues for Internet Explorer & other browsers
+- [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
 - [ ] Markup clean-up: trim unused code
 - [ ]	…
 
