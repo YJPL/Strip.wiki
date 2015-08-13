@@ -112,3 +112,5 @@ _Customise_
 ## Code review needed
 
 Do you know how this theme can be improved? Please send your findings and suggestions over to hoa // @ // silent-comics.com. Thank you.
+
+![](http://silentcomics.com/images/silentcomics_featured-015.png)
