@@ -1,1 +1,0 @@
-![](http://silentcomics.com/images/silentcomics_featured-015.png/)
