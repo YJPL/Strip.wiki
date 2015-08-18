@@ -30,6 +30,7 @@ The theme is not optimised for production yet, but feel free to grab a copy an t
 3. Create your menus and submenus, you can add a header image, a background image and change the background colour.
 
 4. Until a vanilla version exists, you have to edit header.php to use your own logo. Replace the Base64 code¹ found in library/inline-logo.svg.php with your own logo. You could use [Mobilefish’s Base64 Encoder](http://www.mobilefish.com/services/base64/base64.php “Mobilefish’s Base64 Encoder”) to encode a SVG file. You can then call your logo in header.php replacing this line: `<?php get_template_part('library/inline', 'logo.svg'); ?>` 
+You can also remove that line and not be bothered to use a logo at all, and use the site title instead.
 
 5. To publish a comic you just need to post as “comic” or add a new comic. To sort comics by story titles, if you want multiple stories, just add a story name. Each series will live in a loop of its own. There is a custom taxonomy-story-draft.php. This is the default unclassified comic stories. Uncategorized stories will automatically be sorted as “draft”.
 The comic stories taxonomies are called by archive-comic.php. You will have to create your own taxonomy-$taxonomy-$term.php manually for each story, after taxonomy-story-draft.php.e.g. if you create a story called “New”, you’ll need to add a file taxonomy-story-new.php. A story title will show in the left hand side above the comic posts, so it’s best to keep titles reasonably short.
