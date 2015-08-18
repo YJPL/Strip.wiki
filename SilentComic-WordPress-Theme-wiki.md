@@ -68,7 +68,7 @@ _Customise_
 - [ ] Comics navigation: the `<title>` link will show up in the middle of the page beneath the comic. An episode’s title (comic post) should not be too long so the navigation doesn’t break on mobile.
 - [ ] If a comic post is uncategorised it will return an error when `WP_DEBUG` is *true*. The comics are sorted by custom taxonomy “story”; so before adding your own story titles, you should add a “draft” category in the “story” box. From there on if you forget to assign a category to your comic post, comics that are not categorized will then fall as “story draft” without prompting any error.
 - [ ] The theme does not (yet) serve smaller images files for mobile as I have not figured the best way to do that.
-- [ ] On the blog side, post formats styling is not 100% completed— Styles for headings, typography rules etc. needs more work. 
+- [ ] On the blog side, post formats styling is not 100% completed. Styles for headings, typography rules etc. needs more work. 
 - [ ] If after changing theme or re-activating the theme, your comics posts won’t show, go to Setting > Permalinks > Save, which will refresh the installation. This shouldn’t happen, though, since this issue is fixed by [Flushing Rewrite on Activation](https://codex.wordpress.org/Function_Reference/register_post_type#Flushing_Rewrite_on_Activation) ✓) 
 
 ## To do:
@@ -91,7 +91,7 @@ _Customise_
 - [ ] Fix comments JS, PHP & CSS ✓⚡︎
 - [ ] Improve 404 page ✓⚡︎
 - [ ] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. ✓⚡︎
-- [ ] Add search for custom taxonomies ⚡︎
+- [ ] Implement search for custom taxonomies ⚡︎
 - [ ] Write documentation ⚡︎
 - [ ] Third parties integration (e-commerce, social media, etc.) ⚡︎
 - [ ] Test + feedback + implementation ⚡︎
@@ -107,7 +107,7 @@ _Customise_
 - [ ] Functions.php has a “print” tag — the function to allow users to pick panels and order prints needs to be implemented from there
 - [ ] Fix compatibility issues for Internet Explorer & other browsers
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
-- [ ] Markup clean-up: trim unused code
+- [ ] Clean markup: trim unused code
 - [ ]	…
 
 ## Code review needed
