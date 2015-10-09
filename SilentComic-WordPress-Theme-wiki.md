@@ -83,20 +83,20 @@ _Customise_
 - [x] Add columns for extra large images ✓
 - [x] Fix 3 columns footer widget media queries ✓
 - [x] Fix or remove sidebar (there should be no sidebar) ✓
-- [ ] Style single images navigations (e.g. for separate panels) ✓⚡︎
+- [x] Style single images navigations (e.g. for separate panels) ✓⚡︎
 - [ ] Improve mobile viewing ✓⚡︎
 - [ ] Fix comments JS, PHP & CSS ✓⚡︎
 - [ ] Improve 404 page ✓⚡︎
-- [ ] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. ✓⚡︎
+- [x] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. Goes to next image on click or keyboard (enable keyboard navigation on previous post as well) ✓⚡︎
 - [ ] Implement search for custom taxonomies ⚡︎
-- [ ] Write documentation ⚡︎
+- [X] Write documentation ⚡︎
 - [ ] Third parties integration (e-commerce, social media, etc.) ⚡︎
 - [ ] Test + feedback + implementation ⚡︎
 - [ ] Add comics navigation icons; add svg symbols with png fallback
 - [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
-- [ ] Custom webfonts not loading on iPad 
-- [ ] Redesign header.php to improve customisation e.g. enable custom logo over header image, etc.)
-- [ ] style sticky post, pagelink and various post formats classes
+- [X] Custom webfonts not loading on iPad 
+- [X] Redesign header.php to improve customisation e.g. enable custom logo over header image, etc. ⚡︎ (still needs improvement)
+- [X] style sticky post, pagelink and various post formats classes
 - [ ] Lots of small css tweaks and fixes
 - [ ] Design a consistent colour scheme!!!
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
