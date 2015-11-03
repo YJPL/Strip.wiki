@@ -17,22 +17,27 @@ _Custom login page_
 
 ## Optimised for Mobile
 
-## Getting started 
+But still testing.
 
-<div markdown="0"><a href="http://j.mp/SilentComics-WP" class="btn btn-noir pull-right">WIP SilentComics Theme — Download from GitHub</a></div>
+## Installation
 
-1. Download [SilentComics WIP](https://github.com/SilentComics/Wordpress-Theme-for-Silent-Comics)
+1. Download the WIP [SilentComics Theme from GitHub](http://j.mp/SilentComics-WP) 
 
-2. Zip SilentComics and upload as new theme into your WorPress dashboard
+2. Upload SilentComics directory into your WordPress installation’s theme folder (wp-content/themes).
 
-3. Create your menus and submenus, you can add header image(s), a background image and change the background colour.
+3. In the WordPress backend, you should now find the theme under *Appearance* > *Themes*. 
 
-4. Until a vanilla version exists, you have to edit header.php to use your own logo. Replace the Base64 code¹ found in library/inline-logo.svg.php with your own logo. You could use [Mobilefish’s Base64 Encoder](http://www.mobilefish.com/services/base64/base64.php “Mobilefish’s Base64 Encoder”) to encode a SVG file. You can then call your logo in header.php replacing this line: `<?php get_template_part('library/inline', 'logo.svg'); ?>` You can also remove that line and not bother about a logo at all, as you can use the site title instead.
+4. Activate theme
 
-5. To publish a comic you just need to post as “comic” or add a new comic. To sort comics by story titles, if you want multiple stories, just add a story name. Each series will live in a loop of its own. There is a custom taxonomy-story-draft.php. This is the default unclassified comic stories. Uncategorized stories will automatically be sorted as “draft”.
-The comic stories taxonomies are called by archive-comic.php. You will have to create your own taxonomy-$taxonomy-$term.php manually for each story, after taxonomy-story-draft.php.e.g. if you create a story called “New”, you’ll need to add a file taxonomy-story-new.php. A story title will show in the left hand side above the comic posts, so it’s best to keep titles reasonably short.
+## Setup
 
-6. Now you decide. You can post each comic episode as a single image. Or, if you post several images in one comic. They will display nicely, taking advantage of the built-in WordPress gallery function. 
+1. Create your menus and submenus, you can add a header image, a background image and change the background colour.
+
+2. To use your own logo, you need to edit header.php. Replace the Base64 code found in library/inline-logo.svg.php with your own logo. You can then call your logo in header.php replacing this line: `<?php get_template_part('library/inline', 'logo.svg'); ?>` You can also remove that line and not bother about a logo at all, if you want to use the site text title instead.
+
+3. To publish a comic you can post under “comic” or “add a new comic”. Add a story name to sort comics by titles for multiple stories. Each series will live in a loop of its own. There is a custom taxonomy-story-draft.php that is the default for unclassified comic stories. UThese will automatically be sorted as “draft”. The comic stories taxonomies are called by archive-comic.php (needs re-write). You will have to create your own taxonomy-$taxonomy-$term.php manually for each story, after taxonomy-story-draft.php.e.g. if you create a story called “New”, you’ll need to add a file taxonomy-story-new.php. A story title will show in the left hand side above the comic posts.
+
+4. Now you can post each comic episode as a single image or several images to form one comic. They will display nicely taking advantage of the built-in WordPress gallery function. 
 
 ![A three columns comic post](http://silentcomics.com/images/3-columns-gallery.jpg)
 _Example, a three columns comic post_
