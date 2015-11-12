@@ -86,12 +86,13 @@ _Customise_
 - [x] Fix or remove sidebar (there should be no sidebar) ✓
 - [x] Style single images navigations (e.g. for separate panels) ✓⚡︎
 - [ ] Improve mobile viewing ✓⚡︎
-- [ ] Fix comments JS, PHP & CSS ✓⚡︎
-- [ ] Improve 404 page ✓⚡︎
-- [x] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. Goes to next image on click or keyboard (enable keyboard navigation on previous post as well) ✓⚡︎
+- [ ] Fix mobile menu ✓⚡︎
+- [ ] Improve comments JS, PHP & CSS ✓⚡︎
+- [X] Improve 404 page ✓⚡︎
+- [x] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. Goes to next image on click or keyboard (keyboard navigation enabled) 
 - [ ] Implement search for custom taxonomies ⚡︎
 - [X] Write documentation ⚡︎
-- [ ] Third parties integration (e-commerce, social media, etc.) ⚡︎
+- [X] Third parties integration (e-commerce, social media, etc.) ⚡︎
 - [ ] Test + feedback + implementation ⚡︎
 - [ ] Add comics navigation icons; add svg symbols with png fallback
 - [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
@@ -99,7 +100,7 @@ _Customise_
 - [X] Redesign header.php to improve customisation e.g. enable custom logo over header image, etc. ⚡︎ (still needs improvement)
 - [X] style sticky post, pagelink and various post formats classes
 - [ ] Lots of small css tweaks and fixes
-- [ ] Design a consistent colour scheme!!!
+- [X] Design a consistent colour scheme!!! ⚡︎
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
 - [ ] Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
 - [ ] Functions.php has a “print” tag — the function to allow users to pick panels and order prints needs to be implemented from there
