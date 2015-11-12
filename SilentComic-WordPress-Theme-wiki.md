@@ -106,6 +106,7 @@ _Customise_
 - [ ] Fix compatibility issues for Internet Explorer & other browsers
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
 - [ ] Clean markup: trim unused code
+- [ ] Implement speed, reduce queries, correct gross mistakes, etc.
 - [ ]	…
 
 ## Code review needed
