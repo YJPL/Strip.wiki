@@ -86,7 +86,7 @@ _Customise_
 - [x] Fix or remove sidebar (there should be no sidebar) ✓
 - [x] Style single images navigations (e.g. for separate panels) ✓⚡︎
 - [ ] Improve mobile viewing ✓⚡︎
-- [ ] Fix mobile menu ✓⚡︎
+- [x] Fix mobile menu ✓
 - [ ] Improve comments JS, PHP & CSS ✓⚡︎
 - [X] Improve 404 page ✓⚡︎
 - [x] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. Goes to next image on click or keyboard (keyboard navigation enabled) 
@@ -99,6 +99,7 @@ _Customise_
 - [X] Custom webfonts not loading on iPad 
 - [X] Redesign header.php to improve customisation e.g. enable custom logo over header image, etc. ⚡︎ (still needs improvement)
 - [X] style sticky post, pagelink and various post formats classes
+- [x] WooCommerce integration / styling fixes ✓⚡︎
 - [ ] Lots of small css tweaks and fixes
 - [X] Design a consistent colour scheme!!! ⚡︎
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
@@ -108,7 +109,7 @@ _Customise_
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
 - [ ] Clean markup: trim unused code
 - [ ] Implement speed, reduce queries, correct gross mistakes, etc.
-- [ ]	…
+- [ ] 	…
 
 ## Code review needed
 
