@@ -25,9 +25,7 @@ But still testing.
 
 2. Upload SilentComics directory into your WordPress installation’s theme folder (wp-content/themes).
 
-3. In the WordPress backend, you should now find the theme under *Appearance* > *Themes*. 
-
-4. Activate theme
+3. In the WordPress backend, find and activate the theme under *Appearance* —> *Themes*. 
 
 ## Setup
 
@@ -37,7 +35,7 @@ But still testing.
 
 3. To publish a comic you can post under “comic” or “add a new comic”. Add a story name to sort comics by titles for multiple stories. Each series will live in a loop of its own. There is a custom taxonomy-story-draft.php that is the default for unclassified comic stories. UThese will automatically be sorted as “draft”. The comic stories taxonomies are called by archive-comic.php (needs re-write). You will have to create your own taxonomy-$taxonomy-$term.php manually for each story, after taxonomy-story-draft.php.e.g. if you create a story called “New”, you’ll need to add a file taxonomy-story-new.php. A story title will show in the left hand side above the comic posts.
 
-4. Now you can post each comic episode as a single image or several images to form one comic. They will display nicely taking advantage of the built-in WordPress gallery function. 
+4. Post each comic episode as a single image or several images to form one comic. The theme allows for high resolution pictures. For large images, the recommended width is 1920px.
 
 ![A three columns comic post](http://silentcomics.com/images/3-columns-gallery.jpg)
 _Example, a three columns comic post_
@@ -55,19 +53,19 @@ _RoyalSlider panel view_
 ![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view-02.jpg)
 _RoyalSlider panel view — transition_
 
-You can use the widget to display three columns above the footer. 
+You can use the widget to display four columns above the footer. 
 
 ![customise dashboard](http://silentcomics.com/images/customise-dashboard.jpg)
 _Customise_
 
 ## Known issues
 
-- [ ] As far as comics editing and management capabilities go, the functions are very basic. In part by design: why complicate things by adding useless features? But also due to my limited coding experience. 
-- [ ] Comics navigation: the `<title>` link will show up in the middle of the page beneath the comic. An episode’s title (comic post) should not be too long so the navigation doesn’t break on mobile.
-- [ ] If a comic post is uncategorised it will return an error when `WP_DEBUG` is *true*. The comics are sorted by custom taxonomy “story”; so before adding your own story titles, you should add a “draft” category in the “story” box. From there on if you forget to assign a category to your comic post, comics that are not categorized will then fall as “story draft” without prompting any error.
-- [ ] The theme does not (yet) serve smaller images files for mobile as I have not figured the best way to do that.
-- [ ] On the blog side, post formats styling is not 100% completed. Styles for headings, typography rules etc. needs more work. 
-- [ ] If after changing theme or re-activating the theme, your comics posts won’t show, go to Setting > Permalinks > Save, which will refresh the installation. This shouldn’t happen, though, since this issue is fixed by [Flushing Rewrite on Activation](https://codex.wordpress.org/Function_Reference/register_post_type#Flushing_Rewrite_on_Activation) ✓) 
+- As far as comics editing and management capabilities go, the functions are basic. This is due to my limited coding ability but also by design. The fewer features, the better. 
+- Comics navigation: the `<title>` link shows up in the middle of the page beneath the comic. An episode’s title (comic post) should not be too long so the navigation doesn’t break on mobile. There might be a better way to sort through all the different comics.
+- The theme does not serve smaller images files for mobile[^1].
+- Styling: CSS stylesheet needs more work. 
+- Theme-check WordPress recommands placing custom post types in plugins, not in themes. Because the theme uses the register_taxonomy() function it doesn’t pass theme-check. Writing a plugin and releasing a simpler version of the theme without the CPT is the next step.
+- UI improvements needed
 
 ## To do:
 ✓ = *done* ✓⚡︎ = *partially done*. **Blank** indicates *room for improvement / work to be done*.
