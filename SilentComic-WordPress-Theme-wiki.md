@@ -1,7 +1,7 @@
 Welcome to the Silent-Comics-WordPress-Theme wiki!
 
-## A few words of warning
-The theme is not optimized for production yet, but feel free to grab a copy and test it. If you are a WordPress developer, and can do a theme review, that would be awesome.
+**Few words of warning**
+*The theme is not optimized for production yet, but feel free to grab a copy and test it. If you are a WordPress developer, and can do a theme review, that would be awesome.*
 
 ## Theme Aim and Focus 
 This theme aims to be a simple to use receptacle for online comics. Simple to use, distraction free, responsive. Designed to display large images, galleries and continuous stories on desktop computers, mobile and tablets. Its main function is a comic post format with basic navigation for webcomics. Ideal for large images, galleries and continuous stories. Display comic pages in ascending or descending order (scroll) or one panel at a time, as a WP gallery in one post (card). In this logic, the theme can read a story panel by panel or page by page. Multiple stories: the theme enables series or one-off stories thanks to the custom taxonomy “story”. If no category is set for a comic story, the comic post will default to “draft”. One column blog with simple typography and post-formats support. Non obtrusive commenting (toggle on & off). Four columns footer widget, no sidebars. 
@@ -61,10 +61,11 @@ _Customise_
 ## Known issues
 
 - As far as comics editing and management capabilities go, the functions are basic. This is due to my limited coding ability but also by design. The fewer features, the better. 
-- Comics navigation: the `<title>` link shows up in the middle of the page beneath the comic. An episode’s title (comic post) should not be too long so the navigation doesn’t break on mobile. There might be a better way to sort through all the different comics.
+- Comics navigation: the `<title>` link shows up in the middle of the page beneath the comic. An episode’s title (comic post) should not be too long so the navigation doesn’t break on mobile. 
 - The theme does not serve smaller images files for mobile[^1].
 - Styling: CSS stylesheet needs more work. 
 - Theme-check WordPress recommands placing custom post types in plugins, not in themes. Because the theme uses the register_taxonomy() function it doesn’t pass theme-check. Writing a plugin and releasing a simpler version of the theme without the CPT is the next step.
+- Architecture: There might be a better way to sort through all the different comics.
 - UI improvements needed
 
 ## To do:
