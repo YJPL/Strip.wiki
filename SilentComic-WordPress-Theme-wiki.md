@@ -110,6 +110,25 @@ _Customise_
 - [ ] Implement speed, reduce queries, correct gross mistakes, etc.
 - [ ] 	…
 
+**CSS issues:** 
+- Fix horizontal space in between rows of gallery images
+- Put comics navigation bar, within .wrap
+- search box 
+- WooCommerce colours 
+- WoocCommerce incomplete styling for buttons
+- 404 calendar display / also check tables
+
+**PHP issues:**
+- pre_get_post is not quite right
+- reduce queries
+- set transients
+- first image in post click goes to post // use this to display archive in a grid
+
+**JS issues**
+- customizer.js is not used / enqueued -> check if you even need this 
+- Implement keyboard-image-navigation.js to go to next image on click
+- RoyalSlider if JavaScript is disabled
+
 ## Code review needed
 
 Do you know how this theme can be improved? Please send your findings and suggestions over to hoa // @ // silent-comics.com. Thank you.
