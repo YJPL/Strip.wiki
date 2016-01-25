@@ -127,7 +127,7 @@ _Customise_
 **JS issues**
 - customizer.js is not used / enqueued -> check if you even need this 
 - Implement keyboard-image-navigation.js to go to next image on click
-- RoyalSlider if JavaScript is disabled
+- RoyalSlider fallback if JavaScript is disabled -> user should still see the pictures in galleries
 
 ## Code review needed
 
