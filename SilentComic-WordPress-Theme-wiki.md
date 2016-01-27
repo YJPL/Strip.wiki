@@ -130,10 +130,11 @@ _Customise_
 - ~~comments on pages are off-style~~
 
 **JS issues**
-- customizer.js is not used / enqueued -> check if you even need this 
+- customizer.js is not used / enqueued -> Does the theme need this?
 - Implement keyboard-image-navigation.js to go to next image on click
-- Fallback for RoyalSlider, galleries should remain visible if JavaScript is disabled
-- improve comments toggle
+- Fallback for RoyalSlider: galleries should remain visible if JavaScript is disabled
+- Improve comments toggle
+
 ## Code review needed
 
 Do you know how this theme can be improved? Please send your findings and suggestions over to hoa // @ // silent-comics.com. Thank you.
