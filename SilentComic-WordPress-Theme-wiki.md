@@ -42,7 +42,7 @@ _Example, a three columns comic post_
 
 Clicking on one image will then take the user to one single image—so the story can read panel by panel. This allows navigation by click and by keyboard.
 
-![Single panel / image view](http://silentcomics.com/images/single_panel-image-view_01.png)
+![Single panel / image view](http://silentcomics.com/images/single_panel-image-view_02.png)
 _Single panel/image view_
 
 Or, if you have multiple images per comic post, you can also use an image. I have tested and would recommend RoyalSlider or Portfolio Slideshow Pro (see below).
