@@ -9,9 +9,9 @@ This theme is a receptacle to showcase and manage online comics. Simple to use, 
 ## Features:  
 *white, light, one-column, fixed-layout, responsive-layout, custom-background, custom-colors, custom-header, custom-menu, featured-images, flexible-header, post-formats, editor-style*
 Minimal look, custom posts format for comics, no sidebar, large images. Custom login page. Large body text set in [Fenix](http://tipotype.com/fenix/), all headings set in Futura.
-Light-weight theme, tested with the latest WordPress version 4.4-beta2-35490. 
+Light-weight theme, tested with the latest WordPress version 4.5-alpha-36414. 
 
-![Custom Login Page](http://silentcomics.com/images/Custom-Login.png)
+![Custom Login Page](http://silentcomics.com/images/custom_login_2.5.6.7.png)
 
 _Custom login page_
 
@@ -137,6 +137,7 @@ _Customise_
 - Implement keyboard-image-navigation.js to go to next image on click
 - Fallback for RoyalSlider: galleries should remain visible if JavaScript is disabled
 - Improve comments toggle
+
 ## Code review needed
 
 Do you know how this theme can be improved? Please send your findings and suggestions over to hoa // @ // silent-comics.com. Thank you.
