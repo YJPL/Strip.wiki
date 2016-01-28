@@ -121,20 +121,22 @@ _Customise_
 - 404 calendar display / also check tables
 - ~~Small title menu box is black instead of purple~~
 - ~~comments on pages are off-style~~
+- ~~pagination navigation~~ 
 
 **PHP issues:**
-- pre_get_post is not quite right
+- ~~pre_get_post is not quite right~~
 - reduce queries
-- set transients
+- set transients for story_term, set transient for menus & widgets
 - first image in post click goes to post // use this to display archive in a grid
 - ~~comments on pages are off-style~~
+- Improve comments toggle
+- ~~Pagination on archives~~
 
 **JS issues**
 - customizer.js is not used / enqueued -> Does the theme need this?
 - Implement keyboard-image-navigation.js to go to next image on click
 - Fallback for RoyalSlider: galleries should remain visible if JavaScript is disabled
 - Improve comments toggle
-
 ## Code review needed
 
 Do you know how this theme can be improved? Please send your findings and suggestions over to hoa // @ // silent-comics.com. Thank you.
