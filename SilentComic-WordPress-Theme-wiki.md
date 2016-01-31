@@ -120,7 +120,7 @@ _Customise_
 - Fine tune WooCommerce styling
 - 404 calendar display / also check tables
 - Add pixel fallback for REM declarations 
-- 
+
 **PHP fixes:**
 - pre_get_post should be changed to exclude comics from is_home (blog pages)
 - reduce queries even more // speed, efficiency
