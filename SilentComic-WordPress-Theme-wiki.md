@@ -84,7 +84,7 @@ _Customise_
 - [x] Fix 3 columns footer widget media queries ✓
 - [x] Fix or remove sidebar (there should be no sidebar) ✓
 - [x] Style single images navigations (e.g. for separate panels) ✓⚡︎
-- [ ] Improve mobile viewing ✓⚡︎
+- [x] Improve mobile viewing ✓⚡︎
 - [x] Fix mobile menu ✓
 - [ ] Improve comments JS, PHP & CSS ✓⚡︎
 - [X] Improve 404 page ✓⚡︎
@@ -99,40 +99,37 @@ _Customise_
 - [X] Redesign header.php to improve customisation e.g. enable custom logo over header image, etc. ⚡︎ (still needs improvement)
 - [X] style sticky post, pagelink and various post formats classes
 - [x] WooCommerce integration / styling fixes ✓⚡︎
-- [ ] Lots of small css tweaks and fixes
-- [X] Design a consistent colour scheme!!! ⚡︎
+- [x] Lots of small css tweaks and fixes ✓⚡︎
+- [x] Design a consistent colour scheme!!! ⚡︎
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
 - [ ] Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
 - [ ] Functions.php has a “print” tag — the function to allow users to pick panels and order prints needs to be implemented from there
 - [ ] Fix compatibility issues for Internet Explorer & other browsers
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
-- [ ] Clean markup: trim unused code
-- [ ] Implement speed, reduce queries, correct gross mistakes, etc.
+- [x] Clean markup: trim unused code ✓⚡︎
+- [x] Implement speed, reduce queries, correct gross mistakes, etc.
 - [ ] 	…
 
-### VS 2.5.6.8 — To do
+### VS 2.5.6.9 — To do
 
-**CSS issues:** 
-- ~~Fix horizontal space in between rows of gallery images~~
-- Align comics navigation bar, within .wrap
-- search box concistency
-- WooCommerce colours 
-- WoocCommerce incomplete styling for buttons
+**CSS fixes:** 
+- Reduce CSS styles to 1800 lines or less
+- Fine tune comics navigation bar for small screens
+- Make the bar cross browsers compatible
+- search box & input boxes styling & concistency
+- Fine tune WooCommerce styling
 - 404 calendar display / also check tables
-- ~~Small title menu box is black instead of purple~~
-- ~~comments on pages are off-style~~
-- ~~pagination navigation~~ 
-
-**PHP issues:**
-- ~~pre_get_post is not quite right~~
-- reduce queries
-- set transients for story_term, set transient for menus & widgets
-- first image in post click goes to post // use this to display archive in a grid
-- ~~comments on pages are off-style~~
+- Add pixel fallback for REM declarations 
+- 
+**PHP fixes:**
+- pre_get_post should be changed to exclude comics from is_home (blog pages)
+- reduce queries even more // speed, efficiency
+- set transients for story_term, set transient for menus & widgets (Partial solution through plugin)
+- first image in post click goes to post // use this to display (set to later version) 
+- archive in a grid (set to later version)
 - Improve comments toggle
-- ~~Pagination on archives~~
 
-**JS issues**
+**JS fixes**
 - customizer.js is not used / enqueued -> Does the theme need this?
 - Implement keyboard-image-navigation.js to go to next image on click
 - Fallback for RoyalSlider: galleries should remain visible if JavaScript is disabled
