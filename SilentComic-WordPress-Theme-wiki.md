@@ -113,13 +113,16 @@ _Customise_
 ### VS 2.5.6.9 — To do
 
 **CSS fixes:** 
-- Reduce CSS styles to 1800 lines or less
+- Keep CSS styling under 2000 lines — Stretch goal: Reduce CSS styles to 1800 lines or less
 - Fine tune comics navigation bar for small screens
-- Make the bar cross browsers compatible
+- Make the comic navigation bar cross browsers compatible
 - search box & input boxes styling & concistency
-- Fine tune WooCommerce styling
+- Fine tune WooCommerce styling 
 - 404 calendar display / also check tables
 - Add pixel fallback for REM declarations 
+- Fix empty right space in galleries to fall 100% within the wrap
+(4px instead of 6px or redo the math)
+- html5 full screen Video obstruct text
 
 **PHP fixes:**
 - pre_get_post should be changed to exclude comics from is_home (blog pages)
@@ -128,6 +131,11 @@ _Customise_
 - first image in post click goes to post // use this to display (set to later version) 
 - archive in a grid (set to later version)
 - Improve comments toggle
+- html5 full screen Video obstruct text
+- set transients for story_term, set transient for menus & widgets (Partial solution through plugin)
+- first image in post click goes to post // use this to display (set to later version) 
+- archive in a grid (set to later version)
+- Better WooCommerce integration (remove clutter on non e-commerce pages)
 
 **JS fixes**
 - customizer.js is not used / enqueued -> Does the theme need this?
