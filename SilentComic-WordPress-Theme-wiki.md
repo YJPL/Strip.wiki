@@ -37,8 +37,8 @@ But still testing.
 
 4. Post each comic episode as a single image or several images to form one comic. The theme allows for high resolution pictures. For large images, the recommended width is 1920px.
 
-![A three columns comic post](http://silentcomics.com/images/3-columns-gallery.jpg)
-_Example, a three columns comic post_
+![A two columns comic post](http://silentcomics.com/images/2-columns-gallery_comic.png)
+_Example, a two columns comic post_
 
 Clicking on one image will then take the user to one single image—so the story can read panel by panel. This allows navigation by click and by keyboard.
 
