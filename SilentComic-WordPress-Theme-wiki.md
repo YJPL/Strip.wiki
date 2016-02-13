@@ -29,23 +29,23 @@ But still testing.
 
 ## Setup
 
-1. Create your menus and submenus, you can add a header image, a background image and change the background colour.
+- 1 Create your menus and submenus. You can add a header image, a background image and change the theme’s background colour.
 
-2. To use your own logo, you need to edit header.php. Replace the Base64 code found in library/inline-logo.svg.php with your own logo. You can then call your logo in header.php replacing this line: `<?php get_template_part('library/inline', 'logo.svg'); ?>` You can also remove that line and not bother about a logo at all, if you want to use the site text title instead.
+- 2 To use your own logo, you need to edit header.php. Replace the Base64 code found in library/inline-logo.svg.php with your own logo. Call your logo in header.php replacing this line: `<?php get_template_part('library/inline', 'logo.svg'); ?>`. You can also remove that line and not bother about a logo at all, if you want to use the site text title instead.
 
-3. To publish a comic you can post under “comic” or “add a new comic”. Add a story name to sort comics by titles for multiple stories. Each series will live in a loop of its own. There is a custom taxonomy-story-draft.php that is the default for unclassified comic stories. UThese will automatically be sorted as “draft”. The comic stories taxonomies are called by archive-comic.php (needs re-write). You will have to create your own taxonomy-$taxonomy-$term.php manually for each story, after taxonomy-story-draft.php.e.g. if you create a story called “New”, you’ll need to add a file taxonomy-story-new.php. A story title will show in the left hand side above the comic posts.
+- 3 To publish a comic you can post under “comic” or “add a new comic”. Add a story name to sort comics by titles for multiple stories. Each series will live in a loop of its own. The default for unclassified comic stories is “draft”. There is an archive page template for all comic stories taxonomies: archive-comic.php. Since the theme has archive ordered by term, you can have any comics story archive on its own page. You need to create your own taxonomy-$taxonomy-$term.php manually for each story, after taxonomy-story-draft.php. e.g. if you created a story called “New”, you must add a file taxonomy-story-new.php. A “new” title link will show in the left hand side above each individual “new” comic posts. This will take you to page displaying all “new” comics in ascendant order. You can change the order in the template. The url will be http://yoururl/story/new
 
-4. Post each comic episode as a single image or several images to form one comic. The theme allows for high resolution pictures. For large images, the recommended width is 1920px.
+- 4 Post each comic episode as a single image or several images to form one comic. The theme allows for high resolution pictures. For large images, the recommended width is 1920px. The theme uses native WordPress galleries for galleries posted in comics and regular posts. Clicking on one image will take the user to a single image page. So a comics can read panel by panel. You can go to the next single panel by click or keyboard navigation (left and right arrows). 
 
 ![A two columns comic post](http://silentcomics.com/images/2-columns-gallery_comic.png)
 _Example, a two columns comic post_
 
-Clicking on one image will then take the user to one single image—so the story can read panel by panel. This allows navigation by click and by keyboard.
+Clicking on one image will take the user to one single image—so the story can read panel by panel. Navigate by click or keyboard arrows.
 
 ![Single panel / image view](http://silentcomics.com/images/single_panel-image-view_02.png)
 _Single panel/image view_
 
-Or, if you have multiple images per comic post, you can also use an image. I have tested and would recommend RoyalSlider or Portfolio Slideshow Pro (see below).
+For galleries, you can use an image slider plugin instead of the single image page. Based on tests, I would recommend RoyalSlider or Portfolio Slideshow Pro.
 
 ![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view.jpg)
 _RoyalSlider panel view_
