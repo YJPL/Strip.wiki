@@ -112,36 +112,49 @@ _Customise_
 
 ### VS 2.5.6.9 — To do
 
-**CSS fixes:** 
-- Keep CSS styling under 2000 lines — Stretch goal: Reduce CSS styles to 1800 lines or less
-- Fine tune comics navigation bar for small screens
-- Make the comic navigation bar cross browsers compatible
+**CSS fixes:**
+- ~~Keep CSS styling under 2000 lines~~ — Stretch goal: Reduce CSS styles to 1800 lines or less
+- Style sticky post 
+- ~~Enhanced branding position~~
+- ~~BASE64 SVG Logo consistent with theme colour~~
+- ~~Changed ```.entry-meta``` to prevent content overflow on medium screens~~
+- ~~Add a proper line height in comments~~
+- ~~Fine tune comics navigation bar for small screens~~
+- Center image navigation on first and last image from a gallery
+- Make the comic navigation bar cross browsers compatible (this probably call for additional stylesheets for IE)
 - search box & input boxes styling & concistency
 - Fine tune WooCommerce styling 
+- ~~Discrepancy in header on WooCommerce cart page (logo & header elements change size~~)
 - 404 calendar display / also check tables
+- ~~Main widget calendar styles~~
 - Add pixel fallback for REM declarations 
 - Fix empty right space in galleries to fall 100% within the wrap
 (4px instead of 6px or redo the math)
-- html5 full screen Video obstruct text
+- html5 full screen Video obstructs text (we can live with it — video with comment can be posted in standard format, video format can be used when full screen is the goal)
+- Enqueue CSS for MailChimp for WordPress plugin properly so you can put an otional stylesheet that only gets used if the plugin is activated.
 
 **PHP fixes:**
-- pre_get_post should be changed to exclude comics from is_home (blog pages)
-- reduce queries even more // speed, efficiency
-- set transients for story_term, set transient for menus & widgets (Partial solution through plugin)
+- ~~pre_get_post should be changed to exclude comics from is_home~~ (blog pages)
+- reduce queries even more for speed and efficiency 
+- set transients for story_term, set transient for menus & widgets (Partial solution through *GWP Widget Cache* plugin)
 - first image in post click goes to post // use this to display (set to later version) 
 - archive in a grid (set to later version)
 - Improve comments toggle
-- html5 full screen Video obstruct text
+- html5 full screen Video obstructs text (we can live with it — video with comment can be posted in standard format, video format can be used when full screen is the goal)
 - set transients for story_term, set transient for menus & widgets (Partial solution through plugin)
 - first image in post click goes to post // use this to display (set to later version) 
-- archive in a grid (set to later version)
-- Better WooCommerce integration (remove clutter on non e-commerce pages)
+- ~~Better WooCommerce integration (remove clutter on non e-commerce pages) see [http://gregrickaby.com/remove-woocommerce-styles-and-scripts/](http://gregrickaby.com/remove-woocommerce-styles-and-scripts/) — done using Devin Walker’s snippet. See: [https://wordimpress.com/how-to-load-woocommerce-scripts-and-styles-only-in-shop/](https://wordimpress.com/how-to-load-woocommerce-scripts-and-styles-only-in-shop/) and: [https://gist.github.com/DevinWalker/7621777](https://gist.github.com/DevinWalker/7621777~~)
+- ~~Set ```set_posts_per_page``` on WooCommerce page~~
+- ~~Monthly archive only diplay the last post in each month~~
 
 **JS fixes**
-- customizer.js is not used / enqueued -> Does the theme need this?
+- ~~enqueue customizer.min.js~~
+- customizer.js error: ```'wp' is not defined. — column 15```
 - Implement keyboard-image-navigation.js to go to next image on click
 - Fallback for RoyalSlider: galleries should remain visible if JavaScript is disabled
 - Improve comments toggle
+- navigation.js: 
+```function toggleFocus() { 'toggleFocus' was used before it was defined. — column 25```
 
 ## Code review needed
 
