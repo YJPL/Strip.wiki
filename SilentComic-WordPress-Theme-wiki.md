@@ -123,22 +123,22 @@ _Customise_
 - Center image navigation on first and last image from a gallery
 - Make the comic navigation bar cross browsers compatible (this probably call for additional stylesheets for IE)
 - search box & input boxes styling & concistency
-- Fine tune WooCommerce styling 
-- ~~Discrepancy in header on WooCommerce cart page (logo & header elements change size~~)
-- 404 calendar display / also check tables
+- ~~Fine tune WooCommerce styling~~ 
+- ~~Discrepancy in header on WooCommerce cart page (logo & header elements change size)~~
+- Enhancement: 404 calendar display and tables
 - ~~Main widget calendar styles~~
 - Add pixel fallback for REM declarations 
 - Fix empty right space in galleries to fall 100% within the wrap
 (4px instead of 6px or redo the math)
-- html5 full screen Video obstructs text (we can live with it — video with comment can be posted in standard format, video format can be used when full screen is the goal)
+- html5 full screen Video obstructs text in video format posts — however it is possible to add text under a video in standard format. The video format can be used when full screen is the goal.
 - Enqueue CSS for MailChimp for WordPress plugin properly so you can put an otional stylesheet that only gets used if the plugin is activated.
 
 **PHP fixes:**
 - ~~pre_get_post should be changed to exclude comics from is_home~~ (blog pages)
 - reduce queries even more for speed and efficiency 
 - set transients for story_term, set transient for menus & widgets (Partial solution through *GWP Widget Cache* plugin)
-- first image in post click goes to post // use this to display (set to later version) 
-- archive in a grid (set to later version)
+- ~~first image in post click goes to post // use this to display (set to later version)~~ 
+- ~~archive in a grid (set to later version)~~
 - Improve comments toggle
 - html5 full screen Video obstructs text (we can live with it — video with comment can be posted in standard format, video format can be used when full screen is the goal)
 - set transients for story_term, set transient for menus & widgets (Partial solution through plugin)
