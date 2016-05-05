@@ -1,7 +1,7 @@
 Welcome to the Silent-Comics-WordPress-Theme wiki!
 
 **Few words of warning**
-*The theme is not optimized for production yet, but feel free to grab a copy and test it. If you are a WordPress developer, and can do a theme review, that would be awesome.*
+*The theme is not optimized for production yet, but feel free to grab a copy and test it. If you are a WordPress developer you can contribute by reviewing the theme.*
 
 ## Theme Aim and Focus 
 SilentComic is a theme to showcase and manage online comics with WordPress. Easy to use, distraction free and responsive. Designed for large images, galleries and continuous stories, optimised for fullscreen mode on desktop computers, mobile and tablets. Its main function is a comic post format with basic navigation for web comics. It will display comics in ascending or descending order (scroll) or one panel at a time, as a WP gallery in one post (card). In this logic, each story reads either panel by panel or page by page. The theme will handle different series or one-offs, sorted under the custom taxonomy “story”. A comics post without category will default to “draft”. Blog features: one column, simple typography, and post-formats. Non obtrusive commenting (toggle on & off). Four columns footer widget, no sidebars. 
@@ -9,7 +9,7 @@ SilentComic is a theme to showcase and manage online comics with WordPress. Easy
 ## Features:  
 *white, light, one-column, fixed-layout, responsive-layout, custom-background, custom-colors, custom-header, custom-menu, featured-images, flexible-header, post-formats, editor-style*
 Minimal look, custom posts format for comics, no sidebar, large images. Custom login page. Large body text set in [Fenix](http://tipotype.com/fenix/), all headings set in Futura.
-Light-weight theme, tested with the latest WordPress version 4.5-alpha-36414. 
+Light-weight theme, tested with the latest WordPress nightly build version. 
 
 ![Custom Login Page](http://silentcomics.com/images/custom_login_2.5.6.7.png)
 
@@ -73,7 +73,7 @@ Pagination behaviour in WordPress is a fragile thing. As in, some changes can re
 ![A two columns comic post](http://silentcomics.com/images/2-columns-gallery_comic.png)
 _Example, a two columns comic post_
 
-Clicking on one image will take the user to one single image—so the story can read panel by panel. Navigate by click or keyboard arrows.
+Clicking on one image will take the user to one single image so the story can read panel by panel. Navigate by click or keyboard arrows.
 
 ![Single panel / image view](http://silentcomics.com/images/single_panel-image-view_02.png)
 _Single panel/image view_
@@ -120,24 +120,24 @@ _Customise_
 - [x] Improve mobile viewing ✓⚡︎
 - [x] Fix mobile menu ✓
 - [ ] Improve comments JS, PHP & CSS ✓⚡︎
-- [X] Improve 404 page ✓⚡︎
+- [x] Improve 404 page ✓⚡︎
 - [x] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. Goes to next image on click or keyboard (keyboard navigation enabled) 
 - [ ] Implement search for custom taxonomies ⚡︎
-- [X] Write documentation ⚡︎
-- [X] Third parties integration (e-commerce, social media, etc.) ⚡︎
+- [x] Write documentation ⚡︎
+- [x] Third parties integration (e-commerce, social media, etc.) ⚡︎
 - [ ] Test + feedback + implementation ⚡︎
 - [ ] Add comics navigation icons; add svg symbols with png fallback
 - [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
 - [X] Custom webfonts not loading on iPad 
-- [X] Redesign header.php to improve customisation e.g. enable custom logo over header image, etc. ⚡︎ (still needs improvement)
-- [X] style sticky post, pagelink and various post formats classes
+- [x] Redesign header.php to improve customisation e.g. enable custom logo over header image, etc. ⚡︎ (still needs improvement)
+- [x] style sticky post, pagelink and various post formats classes
 - [x] WooCommerce integration / styling fixes ✓⚡︎
 - [x] Lots of small css tweaks and fixes ✓⚡︎
 - [x] Design a consistent colour scheme!!! ⚡︎
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
 - [ ] Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
 - [ ] Functions.php has a “print” tag — the function to allow users to pick panels and order prints needs to be implemented from there
-- [ ] Fix compatibility issues for Internet Explorer & other browsers
+- [x] Fix compatibility issues for Internet Explorer & other browsers
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
 - [x] Clean markup: trim unused code ✓⚡︎
 - [x] Implement speed, reduce queries, correct gross mistakes, etc.
