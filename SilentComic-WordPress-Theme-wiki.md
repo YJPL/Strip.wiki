@@ -80,10 +80,10 @@ _Single panel/image view_
 
 For galleries, you can use an image slider plugin instead of the single image page. Based on tests, I would recommend RoyalSlider or Portfolio Slideshow Pro.
 
-![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view.jpg)
+![RoyalSlider panel view](http://silentcomics.com/images/RoyalSlider-Panel-view_01.png)
 _RoyalSlider panel view_
 
-![RoyalSlider panel view](http://silentcomics.com/images/800X1280_RoyalSlider-Panel-view-02.jpg)
+![RoyalSlider panel view](http://silentcomics.com/images/RoyalSlider-Panel-view_transition.png)
 _RoyalSlider panel view — transition_
 
 You can use the widget to display four columns above the footer. 
