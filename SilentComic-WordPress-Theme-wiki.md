@@ -48,6 +48,9 @@ Comics specific archive templates:
 `archive-comic.php`
 This is where all your comics are archived in ascending order, by title. Pagination is set by default to the default posts per page set in WordPress dashboard > Settings > Reading `Blog pages show at most` number. You can change the `'posts_per_page'` number.
 
+![Archive page](http://silentcomics.com/images/silentcomics_archive.png)
+_Story Archive page sample_
+
 `archive-story.php`
 This is a template you can use to archive your comics in a four columns grids.
 Archived by title in descending order by default. You can add a story term (your story name) to `'story'`
