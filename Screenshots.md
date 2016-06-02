@@ -1,0 +1,31 @@
+![Custom Login Page](http://silentcomics.com/images/custom_login_2.5.6.7.png)
+
+_Custom login page_
+
+![Archive page](http://silentcomics.com/images/silentcomics_archive.png)
+_Story Archive page sample_
+
+![Archive page](http://silentcomics.com/images/comic_archive.png)
+_Story Archive page sample_
+
+![A two columns comic post](http://silentcomics.com/images/2-columns-gallery_comic.png)
+_Example, a two columns comic post_
+
+Clicking on one image will take the user to one single image so the story can read panel by panel. Navigate by click or keyboard arrows.
+
+![Single panel / image view](http://silentcomics.com/images/single_panel-image-view_02.png)
+_Single panel/image view_
+
+![Single panel / image view](http://silentcomics.com/images/3-columns-comics-gallery.png)
+_Three columns gallery comics_
+
+![RoyalSlider panel view](http://silentcomics.com/images/RoyalSlider-Panel-view_01.png)
+_RoyalSlider panel view_
+
+![RoyalSlider panel view](http://silentcomics.com/images/RoyalSlider-Panel-view_transition.png)
+_RoyalSlider panel view — transition_
+
+![customise dashboard](http://silentcomics.com/images/customise-dashboard.jpg)
+_Customise_
+
+![See you again!](http://silentcomics.com/images/silentcomics_featured-015.png)
