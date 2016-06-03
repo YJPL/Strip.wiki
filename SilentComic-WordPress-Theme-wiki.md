@@ -113,7 +113,7 @@ _Customise_
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
 - [ ] Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
 - [ ] Functions.php has a “print” tag — implement a function to allow users to pick panels and order prints
-- [] Third parties integration (social media, etc.)
+- [ ] Third parties integration (social media, etc.)
 - [x] Improve mobile viewing ✓⚡︎
 - [x] Improve mobile menu, accessibility ✓
 - [x] Improve 404 page ✓⚡︎
