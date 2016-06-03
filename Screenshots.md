@@ -28,4 +28,6 @@ _RoyalSlider panel view — transition_
 ![customise dashboard](http://silentcomics.com/images/customise-dashboard.jpg)
 _Customise_
 
+![Alt text](http://silentcomics.com/SC_LOGO.svg)
+
 ![See you again!](http://silentcomics.com/images/silentcomics_featured-015.png)
