@@ -29,6 +29,6 @@ _RoyalSlider panel view — transition_
 _Customise_
 
 ![Alt text](http://silentcomics.com/SC_LOGO.svg)
-_An example of the theme's logo in sag format_
+_An example of the theme's logo in .svg format_
 
 ![See you again!](http://silentcomics.com/images/silentcomics_featured-015.png)
