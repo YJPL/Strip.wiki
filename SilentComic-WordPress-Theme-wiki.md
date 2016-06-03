@@ -101,8 +101,8 @@ _Customise_
 - Architecture: There might be a better way to sort through all the different comics.
 
 ## To do:
-✓ = *done* ✓⚡︎ = *partially done*. **Blank** indicates *room for improvement / work to be done*.
-{: .notice}
+Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*, ✓ = *done* 
+
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
 - [ ] Test + feedback + implementation ⚡︎
 - [ ] Add comics navigation icons; add svg symbols with png fallback
