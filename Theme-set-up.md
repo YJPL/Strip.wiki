@@ -1,5 +1,3 @@
-Welcome to the Silent-Comics-WordPress-Theme wiki!
-
 **Few words of warning**
 *The theme is not optimized for production yet, but feel free to grab a copy and test it. Right now this theme contains some functions (custom post type and taxonomies) that should be ported to a plugin. Until then, be warned that you will lose access to the custom posts data when changing theme. If you are a WordPress developer you can contribute by reviewing the theme.*
 
