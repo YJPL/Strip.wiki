@@ -8,6 +8,9 @@ _Story Archive page sample_
 ![Archive page](http://silentcomics.com/images/comic_archive.png)
 _Story Archive page sample_
 
+![A single image comic post](http://silentcomics.com/images/Single-comic-post.jpg)
+_Example, a single image comic post_
+
 ![A two columns comic post](http://silentcomics.com/images/2-columns-gallery_comic.png)
 _Example, a two columns comic post_
 
