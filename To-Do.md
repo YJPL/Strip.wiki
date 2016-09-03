@@ -1,0 +1,59 @@
+## Known issues
+
+- Theme-check WordPress recommands placing custom post types in plugins, not in themes. Because the theme uses the register_taxonomy() function it doesn’t pass theme-check. Writing a plugin and releasing a simpler version of the theme without the CPT is the next step.
+- As far as comics editing and management capabilities go, the functions are basic. This is due to my limited coding ability but also by design. The fewer features, the better.  
+- Architecture: There might be a better way to sort through all the different comics.
+
+## To do:
+Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*, ✓ = *done* 
+
+- [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
+- [ ] Test + feedback + implementation ⚡︎
+- [ ] Add comics navigation icons; add svg symbols with png fallback
+- [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
+- [ ] Improve custom post and theme logic from a user point of view ✓⚡︎
+- [ ] Improve comments JS, PHP & CSS ✓⚡︎
+- [ ] Implement search for custom taxonomies ⚡︎
+- [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
+- [ ] Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
+- [ ] Functions.php has a “print” tag — implement a function to allow users to pick panels and order prints
+- [ ] Third parties integration (social media, etc.)
+- [x] Improve mobile viewing ✓⚡︎
+- [x] Improve mobile menu, accessibility ✓
+- [x] Improve 404 page ✓⚡︎
+- [x] Modify navigation to show first, previous, next, last webcomic post ✓
+- [x] Review the navigation / pagination logic (test) ✓
+- [x] Design a minimal, custom post type for comics ✓
+- [x] Add and enable multiple stories by custom taxonomies ✓
+- [x] improve category.php & custom comic categories using custom taxonomies, rather than built-in categories ✓
+- [x] Re-design the archive page(s) with custom taxonomies ✓
+- [x] Reverse WP default order for comics archive ✓
+- [x] Page grid to display books / episodes if not in archive
+- [x] Add columns for extra large images ✓
+- [x] Fix 3 columns footer widget media queries ✓
+- [x] Fix or remove sidebar (there should be no sidebar) ✓
+- [x] Style single images navigations (e.g. for separate panels) ✓⚡︎
+- [x] Improve image.php -> Fix image per image comic posts navigation, navigate through images within the same post. Goes to next image on click or keyboard (keyboard navigation enabled) 
+- [x] Write documentation ⚡︎
+- [x] Third parties integration (WooCommerce, RoyalSlider, MailChimp for WordPress)
+- [X] Custom webfonts not loading on iPad 
+- [x] Custom logo
+— [X] Header image 
+- [x] style sticky post, pagelink and various post formats classes
+- [x] WooCommerce integration / styling fixes ✓⚡︎
+- [x] Lots of small css tweaks and fixes ✓⚡︎
+- [x] Consistent colour scheme ⚡︎
+- [x] Fix compatibility issues for Internet Explorer & other browsers
+- [x] Clean markup: trim unused code ✓⚡︎
+- [x] Implement speed, reduce queries, correct gross mistakes, etc.
+- [ ] 	…
+
+## Code review needed
+
+Do you know how this theme can be improved? 
+
+Please send your findings and suggestions over to hoa // @ // silent-comics.com. 
+
+Want to help in any other way? You are more than welcome to [support this project ♥](http://silentcomics.com/subscribe/). *Thank you!*
+
+![See you again!](http://silentcomics.com/images/silentcomics_featured-015.png)[visit the Silent Comics site](http://silent-comics.com)
