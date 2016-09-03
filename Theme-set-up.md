@@ -5,3 +5,5 @@
 ## Theme Aim and Focus
 
 SilentComic is a theme to showcase and manage online comics with WordPress. Easy to use, distraction free and responsive. Designed for large images, galleries and continuous stories. Optimised for full screen mode on desktop computers, mobile and tablets. Its main function is a comic post format with basic navigation for web comics. You can display comics in ascending or descending order (scroll) or one panel at a time, as a WP gallery (card). Following this logic, each story can read either panel by panel or page by page. The theme will handle different series or one-offs, sorted under the custom taxonomy “story”. A comics post without category will default to “draft”. Blog features: one column, simple typography, and post-formats. Non obtrusive commenting (toggle on & off). Four columns footer widget, no sidebars.
+
+https://github.com/SilentComics/SilentComics-for-WordPress.wiki.git
