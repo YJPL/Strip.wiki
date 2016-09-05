@@ -1,6 +1,6 @@
 ## Installation
 
-1. Download [SilentComics WIP](https://github.com/SilentComics/Wordpress-Theme-for-Silent-Comics)
+1. Download [SilentComics WIP](https://github.com/SilentComics/SilentComics-for-WordPress)
 
 2. Upload SilentComics directory into your WordPress installation’s theme folder (wp-content/themes).
 
