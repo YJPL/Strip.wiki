@@ -29,7 +29,10 @@ _RoyalSlider panel view_
 _RoyalSlider panel view — transition_
 
 ![customise dashboard](http://silentcomics.com/images/customise-dashboard.jpg)
-_Customise_
+_Customiser: Adding logo option_
+
+![customise dashboard](http://silentcomics.com/images/customise-dashboard_02.jpg)
+_Customiser_
 
 ![Alt text](http://silentcomics.com/SC_LOGO.svg)
 _An example of the theme's logo in .svg format_
