@@ -35,6 +35,6 @@ _Customiser: Adding logo option_
 _Customiser_
 
 ![Alt text](http://silentcomics.com/SC_LOGO.svg)
-_An example of the theme's logo in .svg format_
+_The default theme's logo in .svg format_
 
 ![See you again!](http://silentcomics.com/images/silentcomics_featured-015.png)
