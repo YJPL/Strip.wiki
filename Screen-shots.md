@@ -1,5 +1,6 @@
-![Custom Login Page](http://silentcomics.com/images/custom_login_2.5.6.7.png)
-
+![Custom Login Page](http://silentcomics.com/images/login_01.png)
+![Custom Login Page](http://silentcomics.com/images/login_02.png)
+![Custom Login Page](http://silentcomics.com/images/login_03.png)
 _Custom login page_
 
 ![Archive page](http://silentcomics.com/images/silentcomics_archive.png)
