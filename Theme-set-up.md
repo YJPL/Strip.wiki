@@ -1,8 +1,8 @@
 ## Installation
 
-1. Download [SilentComics WIP](https://github.com/SilentComics/SilentComics-for-WordPress)
+1. Download [Strip](https://github.com/SilentComics/Strip) theme
 
-2. Upload SilentComics directory into your WordPress installation’s theme folder (wp-content/themes).
+2. Upload *Strip* directory into your WordPress installation’s theme folder (wp-content/themes).
 
 3. In the WordPress backend, find and activate the theme under *Appearance* —> *Themes*. 
 
@@ -10,7 +10,7 @@
 
 1. Create your menu and submenus. You can add a header image, a background image and change the background colour.
 
-2. To use your own logo in svg format, you need to edit header.php. Replace the Base64 code found in library/inline-logo.svg.php with your own logo. You can then call your logo in header.php replacing this line: `<?php get_template_part('library/inline', 'logo.svg'); ?>`. Or remove that line if you don’t bother about a svg logo. You can also add a custom image logo from the customizer → site identity → logo, just use the site text title or both.
+2. To use your own logo in svg format, you need to edit header.php. Replace the Base64 code found in assets/inline-logo.svg.php with your own logo. You can then call your logo in header.php replacing this line: `<?php get_template_part('library/inline', 'logo.svg'); ?>`. Or remove that line if you don’t bother about a svg logo. You can also add a custom image logo from the customizer → site identity → logo, just use the site text title or both.
 
 3. To publish a comic you can post under “comic” or “add a new comic”. Add a story name to sort comics by titles for multiple stories. Each series will live in a loop of its own. The default for unclassified comic stories is “draft”. There is an archive page template for all comic stories taxonomies: archive-comic.php. Since the theme has archive ordered by term, you can have any comics story archive on its own page. You need to write your own `taxonomy-$taxonomy-$term.php` for each story, after `taxonomy-story-draft.php`. e.g. if you created a story called “name”, you must add a file taxonomy-story-new.php. A “new” title link will show in the left hand side above each individual “name” comic posts. This will take you to page displaying all “name” comics in ascendant order. You can change the order in the template. The url will be http://yoururl/story/name
 
@@ -75,7 +75,8 @@ _Customise_
 
 Do you know how this theme can be improved? 
 
-Please send your findings and suggestions over to hoa // @ // silent-comics.com. 
+Don’t hesitate to contribute or review the theme.
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
 Want to help in any other way? You are more than welcome to [support this project ♥](http://silentcomics.com/lynchpin/). *Thank you!*
 
