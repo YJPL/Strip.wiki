@@ -10,16 +10,16 @@
 
 1. Create your menu and submenus. You can add a header image, a background image and change the background colour.
 
-2. To use your own logo in svg format, you need to edit header.php. Replace the Base64 code found in assets/inline-logo.svg.php with your own logo. You can then call your logo in header.php replacing this line: `<?php get_template_part('library/inline', 'logo.svg'); ?>`. Or remove that line if you don’t bother about a svg logo. You can also add a custom image logo from the customizer → site identity → logo, just use the site text title or both.
+2. To use your own logo in svg format, you need to edit header.php. Replace the Base64 code found in assets/inline-logo.svg.php with your own logo. You can then call your logo in header.php replacing this line: `<?php get_template_part('assets/inline', 'logo.svg'); ?>`. Or remove that line if you don’t bother about a svg logo. You can also add a custom image logo from the customizer → site identity → logo, just use the site text title or both.
 
 3. To publish a comic you can post under “comic” or “add a new comic”. Add a story name to sort comics by titles for multiple stories. Each series will live in a loop of its own. The default for unclassified comic stories is “draft”. There is an archive page template for all comic stories taxonomies: archive-comic.php. Since the theme has archive ordered by term, you can have any comics story archive on its own page. You need to write your own `taxonomy-$taxonomy-$term.php` for each story, after `taxonomy-story-draft.php`. e.g. if you created a story called “name”, you must add a file taxonomy-story-new.php. A “new” title link will show in the left hand side above each individual “name” comic posts. This will take you to page displaying all “name” comics in ascendant order. You can change the order in the template. The url will be http://yoururl/story/name
 
 4. Post each comic episode as a single image or several images to form one comic. The theme allows for high resolution pictures. For large images, the recommended width is 1920px. The theme uses native WordPress galleries for galleries posted in comics and regular posts. Clicking on one image will take the user to a single image page. So a comics can read panel by panel. You can go to the next single panel by click or keyboard navigation (left and right arrows). For galleries, you can use an image slider plugin instead of the single image page template. These plugins work well with the theme: [RoyalSlider](http://dimsemenov.com/plugins/royal-slider/), [Photoswipe Masonry Gallery](https://wordpress.org/plugins/photoswipe-masonry/) or [Portfolio Slideshow](https://portfolioslideshow.com/).
 
 ## Managing comics
-Archive by terms -> see above
+Once you create a comic story, or episode, you should assign it a “story” name. If you are familiar wirh WordPress, think about story as a *taxonomy* or category. This allows you to sort through and archive multiple stories. Archiving comics by story `$terms` is easy.  Once you have created your first comic posts, you can replace “name” in the template `taxonomy-story-name.php` by your story you’ll have to change  with your own title. For multiple stories, just clone this template with new details for each new story. You can also write a story description which will show on the specific story archive pages.
 
-Templates:
+### Templates:
 `archive.php`
 This is the archive for your regular blog posts, unless you play with functions.php to change this behaviour, the comics won’t be archived in this page. 
 
@@ -27,27 +27,26 @@ Comics specific archive templates:
 `archive-comic.php`
 This is where all your comics are archived in ascending order, by title. Pagination is set by default to the default posts per page set in WordPress dashboard > Settings > Reading `Blog pages show at most` number. You can change the `'posts_per_page'` number.
 
-![Archive page](http://silentcomics.com/images/silentcomics_archive.png)
-_Story Archive page sample_
-
 `archive-story.php`
 This is a template you can use to archive your comics in a four columns grids.
 Archived by title in descending order by default. You can add a story term (your story name) to `'story'`
 You can change `'posts_per_page'` number, use `-1` to retrieve all the comics. Change `'DESC'` to `'ASC'` if you want the comics to appear in chronological order, starting from the first.   
 
 ![Archive page](http://silentcomics.com/images/comic_archive.png)
-_Story Archive page sample_
+<figcaption>Archive page</figcaption>
+
 
 `archive-titles.php`
 This template call all comics episodes but will only display their titles, in ascending order. It’s basically a single row of titles, grouped by stories. 
 
 `taxonomy-story-draft.php`
 The fallback for all uncategorized stories — no pagination.
-You should have a category 
-It’s a good reminder for your unpublished stories
+You should have a name for each story. 
+Draft is a good place to store unpublished stories
 
 `taxonomy-story-name.php` 
-A sample template — replace “name” by your own story title and duplicate this template with new details for each new story
+This is a sample template. Replace “name” by your own story title and you are good to go.
+It will archive all the comics stories falling under that “name”.
 
 ## A word about pagination.
 Pagination behaviour in WordPress is a fragile thing. As in, some changes can result in unpredictable behaviour. I have tried to comment the templates to avoid unexpected results such as breaking pagination or not displaying admin dashboard as expected.
