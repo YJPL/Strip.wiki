@@ -48,7 +48,8 @@ Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*
 - [x] Implement speed, reduce queries, correct gross mistakes, etc.
 - [ ] 	…
 
-## Code review needed
+
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
 Do you know how this theme can be improved? 
 
