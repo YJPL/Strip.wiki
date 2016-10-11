@@ -12,6 +12,7 @@ Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*
 - [ ] Add comics navigation icons; add svg symbols with png fallback
 - [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
 - [ ] Improve custom post and theme logic from a user point of view ✓⚡︎
+- [ ] Improve pagination on some archive templates
 - [ ] Improve comments JS, PHP & CSS ✓⚡︎
 - [ ] Implement search for custom taxonomies ⚡︎
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
