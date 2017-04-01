@@ -8,20 +8,20 @@
 Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*, ✓ = *done* 
 
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
-- [ ] highlight current comic post link
-- [ ] add option to show the latest comics on home page
+- [ ] Highlight current comic post link
 - [ ] remove post_class();
 - [ ] more consistent colour scheme — add JavaScript function to change styling, link colours etc.
-- [ ] Test + feedback + implementation ⚡︎
 - [ ] Add comics navigation icons; add svg symbols with png fallback
 - [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
-- [ ] Improve custom post and theme logic from a user point of view ✓⚡︎
-- [ ] Improve comments JS, PHP & CSS ✓⚡︎
-- [ ] Implement search for custom taxonomies ⚡︎
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
 - [ ] Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
-- [ ] Functions.php has a “print” tag — implement a function to allow users to pick panels and order prints
+- [ ] Functions.php has a “print” tag — implement this function to allow users to pick panels and order prints
 - [ ] Third parties integration (social media, etc.)
+- [ ] Test + feedback + implementation ⚡︎
+- [ ] Improve custom post and theme logic from a user point of view ✓⚡︎
+- [ ] Implement search for custom taxonomies ⚡︎
+- [x] Improve comments JS, PHP & CSS ✓⚡︎
+- [x] Add an option to show the latest comics on `is_home` (blog) page  ✓⚡︎
 - [x] serve scaled image on grid page archive (improve get_first_image() function)
 - [x] Improve pagination on some archive templates
 - [x] Add an author page template
