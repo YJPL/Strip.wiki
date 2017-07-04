@@ -9,6 +9,12 @@ _Story Archive page sample_
 ![Archive page](http://silentcomics.com/images/comic_archive.png)
 _Story Archive page sample_
 
+![Home page](http://silentcomics.com/images/CS_gridless.png)
+_Static home page with four column sample_
+
+![Home page](http://silentcomics.com/images/CS_grid.png)
+_Static home page with four columns, site layout revised with [Tachyons X-ray](http://tachyons.io/xray/) Chrome plugin_
+
 ![A single image comic post](http://silentcomics.com/images/Single-comic-post.jpg)
 _Example, a single image comic post_
 
