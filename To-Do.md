@@ -1,6 +1,6 @@
 ## Known issues
 
-*This theme is build for a specific project with its own constraints, on top of my own limited coding ability. And that is why we have known issues here:*[]]
+*This theme is build for a specific project with its own constraints, on top of my own limited coding ability. And that is why we have known issues here:*
 
 - The theme doesn't follow WordPress.org requirements of separation of presentation and content. To be specific, two ```functions, register_post_type()``` and ```register_taxonomy()``` should go in a plugin. These enable  "comics", and sorting through different series or  "stories". In effect, this creates an unvolontary lock-in effect. This means you would lose access to your (comics) data if you used this theme and then switched to another theme. The data would still exist but you wouldn’t be able to see it. That is an unwanted consequence of sharing this theme. Until a simple comic plugin can solve this potential issue, it is best to avoid using this theme on your live site. **DON’T** use it on your live site, unless the above doesn’t bother you.
 - Theme-check: WordPress recommands placing custom post types in plugins, not in themes. Again since the theme uses ```register_taxonomy()``` and ```register_post_type()``` it doesn’t pass theme-check. Writing a plugin and releasing a simpler version of the theme should be the next step for this project.
