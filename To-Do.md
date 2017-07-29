@@ -1,16 +1,21 @@
 ## Known issues
 
-- Theme-check WordPress recommands placing custom post types in plugins, not in themes. Because the theme uses the register_taxonomy() function it doesn’t pass theme-check. Writing a plugin and releasing a simpler version of the theme without the CPT is the next step.
-- As far as comics editing and management capabilities go, the functions are basic. This is due to my limited coding ability but also by design. The fewer features, the better.  
-- Architecture: There might be a better way to sort through all the different comics.
+*This theme is build for a specific project with its own constraints, on top of my own limited coding ability. And that is why we have known issues here:*[]]
+
+- The theme doesn't follow WordPress.org requirements of separation of presentation and content. To be specific, two ```functions, register_post_type()``` and ```register_taxonomy()``` should go in a plugin. These enable  "comics", and sorting through different series or  "stories". In effect, this creates an unvolontary lock-in effect. This means you would lose access to your (comics) data if you used this theme and then switched to another theme. The data would still exist but you wouldn’t be able to see it. That is an unwanted consequence of sharing this theme. Until a simple comic plugin can solve this potential issue, it is best to avoid using this theme on your live site. **DON’T** use it on your live site, unless the above doesn’t bother you.
+- Theme-check: WordPress recommands placing custom post types in plugins, not in themes. Again since the theme uses ```register_taxonomy()``` and ```register_post_type()``` it doesn’t pass theme-check. Writing a plugin and releasing a simpler version of the theme should be the next step for this project.
+
+- As far as comics editing and management capabilities go, the functions are basic. This is due to my limited coding ability but also by design. The fewer features, the better. 
+
+- Architecture: There might be a better way to sort through all the different comics. Incremental improvement works wonder.[][] 
 
 ## To do:
-Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*, ✓ = *done* 
+Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*, checked / ✓ = *done* 
 
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
 - [ ] Highlight current comic post link
 - [ ] remove post_class();
-- [ ] more consistent colour scheme — add JavaScript function to change styling, link colours etc.
+- [ ] more consistent colour scheme — add JavaScript functions to change styling, link colours etc.
 - [ ] Add comics navigation icons; add svg symbols with png fallback
 - [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
 - [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
