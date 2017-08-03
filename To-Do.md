@@ -7,7 +7,7 @@
 
 - As far as comics editing and management capabilities go, the functions are basic. This is due to my limited coding ability but also by design. The fewer features, the better. 
 
-- Architecture: There might be a better way to sort through all the different comics. Incremental improvement works wonder.[][] 
+- Architecture: There might be a better way to sort through all the different comics. Incremental improvement works wonder.
 
 ## To do:
 Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*, checked / ✓ = *done* 
