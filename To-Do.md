@@ -30,6 +30,7 @@ Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
 ## Done
+- [x] Added Gutenberg with REST API support
 - [x] Improve comments JS, PHP & CSS ✓⚡︎
 - [x] Add an option to show the latest comics on `is_home` (blog) page  ✓⚡︎
 - [x] serve scaled image on grid page archive (improve get_first_image() function)
