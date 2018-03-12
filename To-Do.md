@@ -25,6 +25,11 @@ Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*
 - [ ] Test + feedback + implementation ⚡︎
 - [ ] Improve custom post and theme logic from a user point of view ✓⚡︎
 - [ ] Implement search for custom taxonomies ⚡︎
+- [ ] 	…
+
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+
+## Done
 - [x] Improve comments JS, PHP & CSS ✓⚡︎
 - [x] Add an option to show the latest comics on `is_home` (blog) page  ✓⚡︎
 - [x] serve scaled image on grid page archive (improve get_first_image() function)
@@ -58,9 +63,6 @@ Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*
 - [x] Fix compatibility issues for Internet Explorer & other browsers
 - [x] Clean markup: trim unused code ✓⚡︎
 - [x] Implement speed, reduce queries, correct gross mistakes, etc.
-- [ ] 	…
-
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
 Do you know how this theme can be improved? 
 
