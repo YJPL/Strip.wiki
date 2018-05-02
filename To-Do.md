@@ -17,8 +17,8 @@ Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*
 - [ ] remove post_class();
 - [ ] more consistent colour scheme — add JavaScript functions to change styling, link colours etc.
 - [ ] Add comics navigation icons; add svg symbols with png fallback
-- [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/)
-- [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance
+- [ ] Add icon support for [icomoon](https://icomoon.io) or [Genericons](http://genericons.com/) (?)
+- [ ] Redesign the whole theme from scratch using *Less* or *Sass* to ease future maintenance (probably not)
 - [ ] Add `<picture>`element support for responsive images. See [picturefill.js + WP](http://www.taupecat.com/2014/05/picturefill-js-wordpress/)
 - [ ] Functions.php has a “print” tag — implement this function to allow users to pick panels and order prints
 - [ ] Third parties integration (social media, etc.)
