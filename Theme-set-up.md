@@ -34,7 +34,7 @@ This is a template you can use to archive your comics in a four columns grids.
 Archived by title in descending order by default. You can add a story term (your story name) to `'story'`
 You can change `'posts_per_page'` number, use `-1` to retrieve all the comics. Change `'DESC'` to `'ASC'` if you want the comics to appear in chronological order, starting from the first.   
 
-![Archive page](http://silentcomics.com/images/comic_archive.png)
+![Archive page](https://silentcomics.com/images/comic_archive.png)
 <figcaption>Archive page</figcaption>
 
 
@@ -53,25 +53,25 @@ It will archive all the comics stories falling under that “name”.
 ## A word about pagination.
 Pagination behaviour in WordPress is a fragile thing. As in, some changes can result in unpredictable behaviour. I have tried to comment the templates to avoid unexpected results such as breaking pagination or not displaying admin dashboard as expected.
 
-![A two columns comic post](http://silentcomics.com/images/2-columns-gallery_comic.png)
+![A two columns comic post](https://silentcomics.com/images/2-columns-gallery_comic.png)
 _Example, a two columns comic post_
 
 Clicking on one image will take the user to one single image so the story can read panel by panel. Navigate by click or keyboard arrows.
 
-![Single panel / image view](http://silentcomics.com/images/single_panel-image-view_02.png)
+![Single panel / image view](https://silentcomics.com/images/single_panel-image-view_02.png)
 _Single panel/image view_
 
 For galleries, you can use an image slider plugin instead of the single image page. Based on tests, I would recommend RoyalSlider or Portfolio Slideshow Pro.
 
-![RoyalSlider panel view](http://silentcomics.com/images/RoyalSlider-Panel-view_01.png)
+![RoyalSlider panel view](https://silentcomics.com/images/RoyalSlider-Panel-view_01.png)
 _RoyalSlider panel view_
 
-![RoyalSlider panel view](http://silentcomics.com/images/RoyalSlider-Panel-view_transition.png)
+![RoyalSlider panel view](https://silentcomics.com/images/RoyalSlider-Panel-view_transition.png)
 _RoyalSlider panel view — transition_
 
 You can use the widget to display four columns above the footer. 
 
-![customise dashboard](http://silentcomics.com/images/customise-dashboard.jpg)
+![customise dashboard](https://silentcomics.com/images/customise-dashboard.jpg)
 _Customise_
 
 Do you know how this theme can be improved? 
@@ -79,6 +79,6 @@ Do you know how this theme can be improved?
 Don’t hesitate to contribute or review the theme.
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
-Want to help in any other way? You are more than welcome to [support this project ♥](http://silentcomics.com/lynchpin/). *Thank you!*
+Want to help in any other way? You are more than welcome to [support this project ♥](https://silentcomics.com/lynchpin/). *Thank you!*
 
-![See you again!](http://silentcomics.com/images/silentcomics_featured-015.png)[visit the Silent Comics site](http://silent-comics.com)
+![See you again!](https://silentcomics.com/images/silentcomics_featured-015.png)[visit the Silent Comics site](https://silent-comics.com)
