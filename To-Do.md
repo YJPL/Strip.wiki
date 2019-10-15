@@ -13,6 +13,7 @@
 Unchecked indicates *room for improvement / to do*, ✓⚡︎ = *partially done*, checked / ✓ = *done* 
 
 - [ ] Split the comic functions from the theme in a separate plugin, in compliance with WP best practices
+- [ ] The theme doesn't have comment pagination code in it. Use `paginate_comments_links()` to add comment pagination
 - [ ] Highlight current comic post link
 - [ ] remove post_class();
 - [ ] more consistent colour scheme — add JavaScript functions to change styling, link colours etc.
