@@ -72,7 +72,7 @@ _RoyalSlider panel view — transition_
 You can use the widget to display four columns above the footer. 
 
 ![customise dashboard](https://log.silentcomics.com/images/customise-dashboard.jpg)
-_Customise_
+_Customised dashboard_
 
 Do you know how this theme can be improved? 
 
@@ -81,4 +81,4 @@ Don’t hesitate to contribute or review the theme.
 
 Want to help in any other way? You are more than welcome to [support this project ♥](https://silentcomics.com/lynchpin/). *Thank you!*
 
-![See you again!](https://silentcomics.com/images/silentcomics_featured-015.png)[visit the Silent Comics site](https://silent-comics.com)
+![See you again!](https://log.silentcomics.com/images/silentcomics_featured-015.png)[visit the Silent Comics site](https://silent-comics.com)
